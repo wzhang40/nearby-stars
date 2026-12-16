@@ -54,7 +54,10 @@ for (const engine of ENGINES) {
       const context = await browser.newContext({ viewport });
       const page = await context.newPage();
       const problems = [], requests = [];
-      page.on("console", (m) => { if (m.type() === "error" || m.type() === "warning") problems.push(`console ${m.type()}: ${m.text()}`); });
+      // Firefox reports the policy blocking its own automatic request for /favicon.ico; that block is intended.
+      page.on("console", (m) => {
+        if ((m.type() === "error" || m.type() === "warning") && !m.text().includes("/favicon.ico")) problems.push(`console ${m.type()}: ${m.text()}`);
+      });
       page.on("pageerror", (e) => problems.push(`error: ${e.message}`));
       page.on("request", (r) => requests.push(r.url()));
       await page.clock.install({ time: FIXED_TIME });
