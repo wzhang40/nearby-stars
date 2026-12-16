@@ -15,5 +15,7 @@ What building this taught, especially surprises and mistakes. Lessons marked **(
 
 ## Testing
 
+- **Firefox reports its own blocked favicon request as a console error.** With `default-src 'none'`, Firefox's automatic request for `/favicon.ico` is blocked (as intended) and logged as an error, which failed every Firefox test on the first GitHub run. The test now ignores that one message, as morse-code does.
+
 - **(general) Faults put in on purpose show gaps.** Leaving out the light travel time passed every test at first, because its effect is tiny; a test that checks that exact term was added.
 - **(general) The page's top-level functions are reachable from Playwright.** `const` and `function` at the top of a classic script are global, so a test can ask the page where it draws a star (`project(...)`) and click exactly there.

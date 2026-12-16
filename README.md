@@ -41,7 +41,8 @@ We see every star by light that left it years ago: 4.2 years for Proxima Centaur
 | Distances and closest approaches | `npm test`: Proxima Centauri, Barnard's Star and Sirius distances; closest approaches of Alpha Centauri, Barnard's Star and Ross 248 against published studies (`tests/spot-checks.json`) | Within the stated tolerances |
 | The tests catch mistakes | Five faults put in on purpose (sign of the northward motion, no light-time correction, wrong leading star, wrong parsec length, plus the README's numbers) | All five caught |
 | Safety rules | `npm test`: page-check, the policy, no network, storage, WebGL or HTML from text | Passes |
-| Behaviour in browsers | `npm run test:browser`: no errors or requests, Sun drawn, list, tapping, slider, Play, drag, zoom, drawing time | Passes in Chromium (Chrome for Testing) on this project's test computer; Firefox and WebKit run on GitHub |
+| Behaviour in browsers | `npm run test:browser`: no errors or requests, Sun drawn, list, tapping, slider, Play, drag, zoom, drawing time | Passes in Chromium (Chrome for Testing) on this project's test computer, and in Chromium, Firefox and WebKit on GitHub (16 December 2026) |
+| The live page | GitHub workflow: the page at wzhang40.github.io is byte-for-byte the committed `index.html` | Matches (16 December 2026) |
 | On real phones | Not yet tested by hand | Expected to work: 2D canvas only, and the tests' 6-times slowed drawing takes about 5 ms a frame |
 
 ## Files
