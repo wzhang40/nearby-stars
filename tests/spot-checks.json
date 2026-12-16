@@ -1,0 +1,13 @@
+{
+  "about": "Published values typed in by hand, to check the page's results against sources other than its own data. Distances in light-years, times in years from the year 2000 (roughly; the published times are rounded).",
+  "distances_at_catalogue_epoch": [
+    { "system": "Alpha Centauri", "object": "Proxima Cen", "ly": 4.2465, "tolerance": 0.002, "source": "Gaia DR3 parallax 768.07 mas (Gaia Collaboration 2023); 3261.56 / 768.07 = 4.2465 ly" },
+    { "system": "Barnard's Star", "object": "Barnard's Star", "ly": 5.963, "tolerance": 0.005, "source": "Gaia DR3 parallax 546.98 mas; 3261.56 / 546.98 = 5.963 ly" },
+    { "system": "Sirius", "object": "alf CMa A (Sirius A)", "ly": 8.60, "tolerance": 0.04, "source": "Hipparcos (van Leeuwen 2007) parallax 379.21 mas; 8.60 ly" }
+  ],
+  "closest_approaches": [
+    { "system": "Alpha Centauri", "ly": 3.16, "ly_tolerance": 0.1, "years_from_2000": 30000, "years_tolerance": 3000, "source": "Dybczynski et al. 2020, arXiv:2003.02069: 0.97 pc in 0.03 Myr" },
+    { "system": "Barnard's Star", "ly": 3.75, "ly_tolerance": 0.05, "years_from_2000": 9800, "years_tolerance": 300, "source": "Bobylev 2010, Astronomy Letters 36, 220: about 3.75 ly around 11,800 CE" },
+    { "system": "Ross 248", "ly": 3.048, "ly_tolerance": 0.05, "years_from_2000": 36500, "years_tolerance": 1000, "source": "2022 estimate quoted by Wikipedia (Ross 248): 0.9345 pc in about 36,500 years; Matthews 1994 gave 3.024 ly in about 36,000 years" }
+  ]
+}

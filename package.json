@@ -1,0 +1,14 @@
+{
+  "name": "nearby-stars",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A 3D map of every known star within 10 parsecs of the Sun, with a time slider, in one self-contained HTML file.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/page.test.mjs tests/physics.test.mjs",
+    "test:browser": "node --test --test-timeout=300000 tests/browser.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
